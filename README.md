@@ -8,8 +8,6 @@ Features an interactive browser UI with real-time Web Audio A/B preview, spectru
 
 ---
 
-<img width="1394" height="1316" alt="スクリーンショット 2026-12-31 5 12 25" src="https://github.com/user-attachments/assets/7dd4521c-ef08-439e-bd13-8af266028f8e" />
-
 ## Features
 
 - **8-Band Parametric EQ**
@@ -73,6 +71,7 @@ Restart ComfyUI and hard-reload your browser.
 
 - **HPF (High-Pass Filter / LC)** passes high frequencies and cuts frequencies *below* the cutoff (`30 Hz` removes sub-rumble while preserving kick/bass fundamentals).
 - **LPF (Low-Pass Filter / HC)** passes low frequencies and cuts frequencies *above* the cutoff (`18 kHz` gently rolls off harsh ultra-highs).
+- Changing `nodes.py` requires a ComfyUI server restart; UI-only updates only require a browser reload.
 
 ## License
 
@@ -81,8 +80,6 @@ MIT
 ---
 
 # 日本語版
-
-<img width="1394" height="1316" alt="スクリーンショット 2026-12-31 5 12 25" src="https://github.com/user-attachments/assets/10b27d1d-5e9b-4c3e-94ff-0c7ea149ab18" />
 
 **音楽全体・BGM・マスタリング**向けに調整された、外部依存ゼロの高速な ComfyUI 用 8 バンド・パラメトリックイコライザーです。
 
@@ -145,14 +142,4 @@ git clone [https://github.com/trancesupura/comfyui-audio-parametric-eq.git](http
    - ポイントを上下にドラッグ：ゲイン
    - **マウスホイール**：**Q 値**
    - **Presets** のチェックボックス：複数プリセットの重ねがけ
-   - **A/B** ボタン：Dry（バイパス）と EQ 適用後の比較
-4. バッジがオレンジ色の **`EST`** の状態では、変更はまだ下流の音声に反映されていません。**Queue** を再実行すると反映され、バッジが緑色の **`SYNCED`** に変わります。
-
-## 補足
-
-- **HPF（ハイパスフィルタ / LC）** は設定した周波数より**高い音を通し、低い音を削ります**（`30 Hz` はキックやベースの重低音を残しつつ超低域のノイズを抑える設定です）。
-- **LPF（ローパスフィルタ / HC）** は設定した周波数より**低い音を通し、高い音を削ります**（`18 kHz` は耳障りな超高域を軽く抑える設定です）。
-
-## ライセンス
-
-MIT
+   - **A/B** ボタン：Dry（バイ
