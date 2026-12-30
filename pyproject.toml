@@ -1,0 +1,14 @@
+[project]
+name = "comfyui-audio-parametric-eq"
+description = "A fast, zero-extra-dependency 8-band parametric equalizer custom node for ComfyUI, tailored for full-mix music, BGM, and mastering. Features an interactive Web Audio A/B preview UI, spectrum visualization, stackable presets, EST/SYNCED status badge, and FFT-based minimum-phase processing."
+version = "1.0.0"
+license = { file = "LICENSE" }
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/trancesupura/comfyui-audio-parametric-eq"
+
+[tool.comfy]
+PublisherId = "trance-supura"
+DisplayName = "ComfyUI Audio Parametric EQ (8-Band)"
+Icon = "https://raw.githubusercontent.com/trancesupura/comfyui-audio-parametric-eq/main/icon.png"
