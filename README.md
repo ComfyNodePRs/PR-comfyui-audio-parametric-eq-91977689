@@ -8,6 +8,8 @@ Features an interactive browser UI with real-time Web Audio A/B preview, spectru
 
 ---
 
+<img width="1394" height="1316" alt="スクリーンショット 2026-12-31 5 12 25" src="https://github.com/user-attachments/assets/c9c7388c-e563-4697-87c6-9fdd4bc66aaa" />
+
 ## Features
 
 - **8-Band Parametric EQ**
@@ -72,6 +74,8 @@ MIT
 ---
 
 # 日本語版
+
+<img width="1394" height="1316" alt="スクリーンショット 2026-12-31 5 12 25" src="https://github.com/user-attachments/assets/b57de8ec-2770-4db5-b600-e3da6b5b4abb" />
 
 **音楽全体・BGM・マスタリング**向けに調整された、外部依存ゼロの高速な ComfyUI 用 8 バンド・パラメトリックイコライザーです。
 
