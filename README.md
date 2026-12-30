@@ -52,7 +52,7 @@ Features an interactive browser UI with real-time Web Audio A/B preview, spectru
 
 ```bash
 cd ComfyUI/custom_nodes
-git clone [https://github.com/trancesupura/comfyui-audio-parametric-eq.git](https://github.com/trancesupura/comfyui-audio-parametric-eq.git)
+git clone https://github.com/trancesupura/comfyui-audio-parametric-eq.git
 ```
 Restart ComfyUI and hard-reload your browser.
 
@@ -129,7 +129,7 @@ Web Audio API によるリアルタイム A/B 試聴、スペクトラム表示�
 
 ```bash
 cd ComfyUI/custom_nodes
-git clone [https://github.com/trancesupura/comfyui-audio-parametric-eq.git](https://github.com/trancesupura/comfyui-audio-parametric-eq.git)
+git clone https://github.com/trancesupura/comfyui-audio-parametric-eq.git
 ```
 インストール後、ComfyUI を再起動し、ブラウザをスーパーリロードしてください。
 
