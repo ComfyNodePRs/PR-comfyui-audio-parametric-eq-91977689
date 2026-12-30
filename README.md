@@ -73,7 +73,6 @@ Restart ComfyUI and hard-reload your browser.
 
 - **HPF (High-Pass Filter / LC)** passes high frequencies and cuts frequencies *below* the cutoff (`30 Hz` removes sub-rumble while preserving kick/bass fundamentals).
 - **LPF (Low-Pass Filter / HC)** passes low frequencies and cuts frequencies *above* the cutoff (`18 kHz` gently rolls off harsh ultra-highs).
-- Changing `nodes.py` requires a ComfyUI server restart; UI-only updates only require a browser reload.
 
 ## License
 
@@ -153,7 +152,6 @@ git clone [https://github.com/trancesupura/comfyui-audio-parametric-eq.git](http
 
 - **HPF（ハイパスフィルタ / LC）** は設定した周波数より**高い音を通し、低い音を削ります**（`30 Hz` はキックやベースの重低音を残しつつ超低域のノイズを抑える設定です）。
 - **LPF（ローパスフィルタ / HC）** は設定した周波数より**低い音を通し、高い音を削ります**（`18 kHz` は耳障りな超高域を軽く抑える設定です）。
-- `nodes.py` を変更した場合は ComfyUI のサーバー再起動が必要です（JS のみの変更はブラウザのリロードで反映されます）。
 
 ## ライセンス
 
