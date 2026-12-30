@@ -8,8 +8,6 @@ Features an interactive browser UI with real-time Web Audio A/B preview, spectru
 
 ---
 
-<img width="1394" height="1316" alt="スクリーンショット 2026-12-31 5 12 25" src="https://github.com/user-attachments/assets/c9c7388c-e563-4697-87c6-9fdd4bc66aaa" />
-
 ## Features
 
 - **8-Band Parametric EQ**
@@ -40,13 +38,21 @@ Features an interactive browser UI with real-time Web Audio A/B preview, spectru
 
 ## Installation
 
-### Via ComfyUI Manager / Comfy Registry
-Search for `comfyui-audio-parametric-eq` (publisher: `trance-supura`) and install.
+### Method 1: Install via ComfyUI Manager (Recommended)
 
-### Manual Installation
+1. Open ComfyUI and navigate to **Manager** → **Custom Nodes Manager** from the menu.
+2. Enter `ComfyUI Audio Parametric EQ (8-Band)` in the search box (you can also search by package ID `comfyui-audio-parametric-eq` or publisher name `trance-supura`).
+3. Click **Install** on **ComfyUI Audio Parametric EQ (8-Band)** (author: `trance-supura`) and wait for completion.
+4. Restart ComfyUI and reload your browser tab.
+
+> **Note:** If it does not appear in search results, update the node list in ComfyUI Manager and search again. Also, if your Manager version includes **Install via Git URL**, you can install it by entering the following URL:
+> `https://github.com/trancesupura/comfyui-audio-parametric-eq.git`
+
+### Method 2: Manual Installation
+
 ```bash
 cd ComfyUI/custom_nodes
-git clone [https://github.com/trance-supura/comfyui-audio-parametric-eq.git](https://github.com/trance-supura/comfyui-audio-parametric-eq.git)
+git clone [https://github.com/trancesupura/comfyui-audio-parametric-eq.git](https://github.com/trancesupura/comfyui-audio-parametric-eq.git)
 ```
 Restart ComfyUI and hard-reload your browser.
 
@@ -74,8 +80,6 @@ MIT
 ---
 
 # 日本語版
-
-<img width="1394" height="1316" alt="スクリーンショット 2026-12-31 5 12 25" src="https://github.com/user-attachments/assets/b57de8ec-2770-4db5-b600-e3da6b5b4abb" />
 
 **音楽全体・BGM・マスタリング**向けに調整された、外部依存ゼロの高速な ComfyUI 用 8 バンド・パラメトリックイコライザーです。
 
@@ -111,13 +115,21 @@ Web Audio API によるリアルタイム A/B 試聴、スペクトラム表示�
 
 ## インストール方法
 
-### ComfyUI Manager / Comfy Registry から
-`comfyui-audio-parametric-eq`（publisher: `trance-supura`）を検索してインストールしてください。
+### 方法 1：ComfyUI Manager（カスタムノードマネージャー）からインストール（推奨）
 
-### 手動インストール
+1. ComfyUI を開き、メニューから **Manager** → **Custom Nodes Manager** を開きます。
+2. 検索欄に `ComfyUI Audio Parametric EQ (8-Band)` と入力します（パッケージ ID の `comfyui-audio-parametric-eq` やパブリッシャー名の `trance-supura` でも検索できます）。
+3. 表示された **ComfyUI Audio Parametric EQ (8-Band)**（作成者：`trance-supura`）の **Install** をクリックし、完了まで待ちます。
+4. ComfyUI を再起動し、ブラウザのタブを再読み込みします。
+
+> **補足：** 検索結果に出てこない場合は、ComfyUI Manager でノード一覧を更新してから再度検索してください。また、お使いの Manager バージョンに **Install via Git URL** がある場合は、以下の URL を入力して導入することもできます：
+> `https://github.com/trancesupura/comfyui-audio-parametric-eq.git`
+
+### 方法 2：手動インストール
+
 ```bash
 cd ComfyUI/custom_nodes
-git clone [https://github.com/trance-supura/comfyui-audio-parametric-eq.git](https://github.com/trance-supura/comfyui-audio-parametric-eq.git)
+git clone [https://github.com/trancesupura/comfyui-audio-parametric-eq.git](https://github.com/trancesupura/comfyui-audio-parametric-eq.git)
 ```
 インストール後、ComfyUI を再起動し、ブラウザをスーパーリロードしてください。
 
@@ -137,6 +149,7 @@ git clone [https://github.com/trance-supura/comfyui-audio-parametric-eq.git](htt
 
 - **HPF（ハイパスフィルタ / LC）** は設定した周波数より**高い音を通し、低い音を削ります**（`30 Hz` はキックやベースの重低音を残しつつ超低域のノイズを抑える設定です）。
 - **LPF（ローパスフィルタ / HC）** は設定した周波数より**低い音を通し、高い音を削ります**（`18 kHz` は耳障りな超高域を軽く抑える設定です）。
+- `nodes.py` を変更した場合は ComfyUI のサーバー再起動が必要です（JS のみの変更はブラウザのリロードで反映されます）。
 
 ## ライセンス
 
